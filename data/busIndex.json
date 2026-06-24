@@ -1,0 +1,9 @@
+{
+  "001": {
+    "routeFile": "route_000.json",
+    "busStopName": {
+      "ja": "高崎駅西口 (4番のりば)",
+      "en": "Takasaki Station West Exit (Platform 4)"
+    }
+  }
+}

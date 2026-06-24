@@ -1,0 +1,70 @@
+{
+  "busName": {
+    "ja": "都心循環線 (系統番号0)",
+    "en": "Downtown Loop Line (Route No. 0)"
+  },
+  "company": {
+    "ja": "群馬バス・上信観光バス共同運行",
+    "en": "Gunma Bus / Joshin Kanko Bus Joint Operation"
+  },
+  "phone": "上信観光バス: 027-388-9250 / 群馬バス: 027-371-8588",
+  "doorRule": {
+    "ja": "後ろ乗り ➔ 前降り",
+    "en": "Board from Rear ➔ Exit from Front"
+  },
+  "doorDetail": {
+    "ja": "真ん中（後ろ）のドアから整理券を取らずに乗り、降りる時に運賃箱に100円を支払って前のドアから降ります。",
+    "en": "Board through the middle (rear) door without taking a numbered ticket. Pay the 100 yen fare at the fare box when exiting through the front door."
+  },
+  "fareRule": {
+    "ja": "一律運賃",
+    "en": "Flat Fare"
+  },
+  "fareAdult": 100,
+  "fareChild": 50,
+  "ytVideoId": "dQw4w9WgXcQ",
+  "timetable": [
+    "08:00", "08:30", "09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "12:00", "12:30", 
+    "13:00", "13:30", "14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00", "17:30", "18:00"
+  ],
+  "seatLayoutImg": "/images/seats_001.png",
+  "payments": {
+    "icCard": { "supported": true, "note": { "ja": "交通系ICカード利用可能", "en": "IC Cards accepted" } },
+    "cash": { "supported": true, "note": { "ja": "現金対応（お釣りが出ます）", "en": "Cash accepted" } }
+  },
+  "accessibility": {
+    "wheelchair": { "supported": true, "note": { "ja": "車椅子対応バス停", "en": "Wheelchair accessible" } },
+    "stroller": { "supported": true, "note": { "ja": "ベビーカーをたたまずに乗車可", "en": "Strollers allowed open" } }
+  },
+  "seats": {
+    "total": 19,
+    "layout": { "ja": "前方ロング・後方2人掛け", "en": "Front: Bench / Rear: 2-row" }
+  },
+  "mapConfig": {
+    "center": { "lat": 36.3235, "lng": 139.0080 },
+    "zoom": 15,
+    "routePoints": [
+      { "name": { "ja": "① 高崎駅西口", "en": "Takasaki Sta. West Exit" }, "lat": 36.32215, "lng": 139.01250, "isStop": true },
+      { "name": { "ja": "② モントレー・オーパ前", "en": "Monterey / OPA" }, "lat": 36.32310, "lng": 139.01160, "isStop": true },
+      { "name": { "ja": "③ 高島屋北入口", "en": "Takashimaya North Ent." }, "lat": 36.32457, "lng": 139.01060, "isStop": true },
+      { "name": { "ja": "④ 慈光通り", "en": "Jiko-dori" }, "lat": 36.32443, "lng": 139.00940, "isStop": true },
+      { "name": { "ja": "⑤ 大手前連雀町", "en": "Otemae Renjaku-cho" }, "lat": 36.32435, "lng": 139.00785, "isStop": true },
+      { "name": { "ja": "⑥ スズラン前", "en": "Suzuran Dep. Store" }, "lat": 36.32430, "lng": 139.00545, "isStop": true },
+      { "name": { "ja": "⑦ 音楽センター前", "en": "Music Center" }, "lat": 36.32434, "lng": 139.00375, "isStop": true },
+      { "name": { "ja": "⑧ 市役所", "en": "City Hall" }, "lat": 36.32280, "lng": 139.00445, "isStop": true },
+      { "name": { "ja": "⑨ 高崎公園前", "en": "Takasaki Park" }, "lat": 36.32080, "lng": 139.00270, "isStop": true },
+      { "name": { "ja": "⑩ 高崎総合医療センター", "en": "Takasaki General Medical Center" }, "lat": 36.3218000, "lng": 139.00175, "isStop": true },
+      { "name": { "ja": "⑪ もてなし広場前", "en": "Motenashi Hiroba" }, "lat": 36.32480, "lng": 139.00273, "isStop": true },
+      { "name": { "ja": "⑫ 総合保健センター・中央図書館", "en": "Health Center / Library" }, "lat": 36.32545, "lng": 139.00220, "isStop": true },
+      { "name": { "ja": "⑬ ＮＴＴ前", "en": "NTT" }, "lat": 36.32580, "lng": 139.00340, "isStop": true },
+      { "name": { "ja": "⑭ 東京電力・スズラン入口", "en": "TEPCO / Suzuran Ent." }, "lat": 36.32590, "lng": 139.00500, "isStop": true },
+      { "name": { "ja": "⑮ 鞘町", "en": "Saya-cho" }, "lat": 36.32590, "lng": 139.00615, "isStop": true },
+      { "name": { "ja": "⑯ 白銀町", "en": "Shirogane-cho" }, "lat": 36.32600, "lng": 139.00780, "isStop": true },
+      { "name": { "ja": "⑰ 通町", "en": "Tori-machi" }, "lat": 36.32600, "lng": 139.00940, "isStop": true },
+      { "name": { "ja": "⑱ 旭町", "en": "Asahi-cho" }, "lat": 36.32500, "lng": 139.01020, "isStop": true },
+      { "name": { "ja": "⑲ 高島屋前", "en": "Takashimaya" }, "lat": 36.323860, "lng": 139.01050, "isStop": true },
+      { "name": { "ja": "⑳ 八島町", "en": "Yashima-cho" }, "lat": 36.32300, "lng": 139.01050, "isStop": true },
+      { "name": { "ja": "㉑ 高崎駅西口（終点）", "en": "Takasaki Sta. West Exit (Terminus)" }, "lat": 36.32215, "lng": 139.01250, "isStop": true }
+    ]
+  }
+}
