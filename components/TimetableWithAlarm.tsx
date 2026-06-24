@@ -21,23 +21,26 @@ export default function TimetableWithAlarm({ timetable, lang }: TimetableWithAla
 
     try {
       if (isAndroid) {
-        // Best-effort: Android intent to show alarms
+        // Android: Use intent scheme
         const intentUrl = 'intent://#Intent;action=android.intent.action.SHOW_ALARMS;end';
-        window.location.href = intentUrl;
+        const link = document.createElement('a');
+        link.href = intentUrl;
+        link.click();
       } else if (isIOS) {
-        // iOS clock scheme
-        window.location.href = 'clock://';
+        // iOS: Try multiple methods for better reliability
+        const link = document.createElement('a');
+        link.href = 'clock://';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
       } else {
         // Fallback
-        window.location.href = 'clock://';
+        const link = document.createElement('a');
+        link.href = 'clock://';
+        link.click();
       }
     } catch (err) {
-      try {
-        if (isAndroid) window.open('intent://#Intent;action=android.intent.action.SHOW_ALARMS;end', '_self');
-        else window.open('clock://', '_self');
-      } catch (e) {
-        // ignore
-      }
+      console.warn('Failed to open clock app:', err);
     }
   }
 
